@@ -25,7 +25,7 @@ const appsData: AppInfo[] = [
     id: "tacklebox",
     name: "TackleBox",
     description:
-      "Organize and keep track of tackle like a pro!",
+      "Organize tackle like a pro!",
     link: "https://tackleboxapp.com",
     isExternal: true,
     logoPlaceholder: (
