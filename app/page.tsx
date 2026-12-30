@@ -1,10 +1,10 @@
 import { AppSlider } from "@/components/app-slider";
-import { apps } from "@/lib/apps";
+import { slides } from "@/lib/slides";
 
 export default function Home() {
   return (
     <main>
-      <AppSlider apps={apps} />
+      <AppSlider slides={slides} />
     </main>
   );
 }

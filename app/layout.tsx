@@ -15,8 +15,10 @@ const inter = Inter({
 export const metadata: Metadata = {
   title: "ironclad apps Portfolio",
   description: "A portfolio of SaaS applications built by ironclad apps, LLC",
+  manifest: "/site.webmanifest",
   icons: {
     icon: "/favicon.ico",
+    apple: "/apple-touch-icon.png",
   },
 };
 
