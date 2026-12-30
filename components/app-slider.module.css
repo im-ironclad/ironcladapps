@@ -519,7 +519,7 @@
   .many .controls {
     margin: 0;
     padding: 0 var(--x);
-    justify-content: flex-end;
+    justify-content: flex-start;
   }
 }
 @media (max-height: 820px), (max-width: 1100px) {
